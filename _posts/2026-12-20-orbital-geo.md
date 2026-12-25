@@ -1,8 +1,8 @@
 ---
 layout: post
-title: Satellite Spotting!
-date: 2026-12-10
-description: Using orbital geometry and some Python magic to track satellites in real time!
+title: Satellite Spotting! (Part 1)
+date: 2026-12-23
+description: TLEs and Kepler's Equations
 tags: [python, satellite, geometry]
 categories: [blog]
 featured: true
@@ -12,3 +12,7 @@ related_publications: true
 toc:
   sidebar: left
 ---
+
+## Introduction
+
+##
