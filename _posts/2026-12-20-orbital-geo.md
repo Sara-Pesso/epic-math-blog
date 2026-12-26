@@ -37,11 +37,11 @@ ISS (ZARYA)
 | 10-11 | Launch Year | Last two digits of the launch year | 98
 | 12-14 | Launch Number | Sequential launch number of that year (i.e., $98067 = 67^{th}$ launch of 1998) | 067
 | 15-17 | Piece of Launch | A = Primary Payload, B = Secondary (rocket body, etc.) | A
-| 19-20 | Epoch Year | Row 2, Col 3 |
-| 21-32 | Epoch Day | Row 2, Col 3 |
-| 34-43 | First Derivative of Mean Motion | Row 2, Col 3 |
-| 45-52 | Second Derivative of Mean Motion | Row 2, Col 3 |
-| 54-61 | BSTAR Drag Term | Row 2, Col 3 |
+| 19-20 | Epoch Year | Last two digits of the year of observation | 26
+| 21-32 | Epoch Day | Fractional day of the year (UTC). For example, 147.25 is the $147^{th}$ at 0600 | 357.96178094
+| 34-43 | First Derivative of Mean Motion | Half the rate of change of mean rotation ($\frac{rev}{day^2}$), representing orbital decay or acceleration | .0000490
+| 45-52 | Second Derivative of Mean Motion | One-sixth the second time derivative of mean motion ($\frac{rev}{day^3}$). Assume a decimal at the start, with the last two characters as base-10 exponent: $0.00000 x 10^0$ | 00000+0
+| 54-61 | BSTAR Drag Term | Radiation pressure / atmospheric drag coefficient ($R_e^{-1}$). Format is implied decimal, plus exponent: $0.93929 x 10^{-4}$ | 93929-4 0
 | 63 | Ephemeris Type | Row 2, Col 3 |
 | 65-68 | Element Set Number | Row 2, Col 3 |
 | 69 | Checksum | Row 2, Col 3 |
