@@ -83,7 +83,7 @@ Where:
 
 - $e$ is the *eccentricity*, or shape parameter, of the (assumed) elliptical orbit. 
 
-This is a *transcendental* equation. TODO
+This is a *transcendental* equation. This just means you cannot use standard arithmetic operations (that is, addition, multiplication, etc.) to solve it. These typically require limiting processes like infinite series or integration to solve.  
 
 Under the assumption of a near circular orbit, that is with eccentricity significantly less than 1 (i.e., $e << 1$) Kepler's Equation simplifies using a Taylor series expansion. 
 
