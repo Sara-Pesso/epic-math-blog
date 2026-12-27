@@ -28,7 +28,8 @@ ISS (ZARYA)
 2 25544  51.6328  80.8067 0006726 160.5949 199.5297 15.49970573601178
 ```
 
-### Line 1:
+### Line 1: Metadata, Epoch, and Drag
+<div class="table-responsive" markdown="1">
 | Column(s) | Field Name | Description| Example |
 | :--- | :---: | :---: | ---: |
 | 1 | Line | Line Number | 1 
@@ -44,5 +45,24 @@ ISS (ZARYA)
 | 54-61 | BSTAR Drag Term | Radiation pressure / atmospheric drag coefficient ($R_e^{-1}$). Format is implied decimal, plus exponent: $0.93929 x 10^{-4}$ | 93929-4 
 | 63 | Ephemeris Type | Specifies the orbital model used to generate the data (0 = SGP4) | 0
 | 65-68 | Element Set Number | An incrementing counter showing how many TLEs have been generated for this object. | 999
-| 69 | Checksum | 
-	A modulo-10 checksum for Line 1 (sum of all digits in the line, counting - as 1 and ignoring letters/spaces/+/., mod 10). | 9
+| 69 | Checksum | A modulo-10 checksum for Line 1 (sum of all digits in the line, counting - as 1 and ignoring letters/spaces/+/., mod 10). | 9
+
+</div>
+
+## Line 2: Classical Orbital Elements
+<div class="table-responsive" markdown="1">
+
+| Column(s) | Field Name | Description| Example |
+| :--- | :---: | :---: | ---: |
+| 1 | Line | Line Number | 2 |
+| 3-7 | NORAD ID | Unique 5-digit NORAD ID | 25544 |
+| 9-16 | Inclination | The tilt of the orbit, relative to Earth's equator (0 to 180 degrees) | 51.6328 |
+| 18-25 | Right Ascension of Ascending Node (RAAN) | Angle from the vernal equinox to the point where the orbit crosses the equator going north (degrees). | 80.8067 |
+| 27-33 | Eccentricity | Shape of the ellipse (unitless, decimal point assumed at the front: 0.0006726). 0 is a perfect circle. | 0006726 |
+| 35-42 | Argument of Pedigree |Angle from the ascending node to the orbit's closest point to Earth (degrees). | 160.5949 |
+| 44-51 | Mean Anomaly | Where the satellite is along its orbital path at the epoch time (degrees, 0° to 360°).| 199.5297 |
+| 53-63 | Mean Motion | Number of complete orbits the satellite makes around Earth per day (revolutions/day). | 15.49970573 |
+| 64-68 | Revolution Number at Epoch | Total number of orbits completed since launch up to the epoch time. | 60117 |
+| 69 | Checksum | Modulo-10 checksum for Line 2| 8 |
+
+</div>
