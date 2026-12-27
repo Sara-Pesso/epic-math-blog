@@ -13,9 +13,11 @@ toc:
   sidebar: left
 ---
 
-## Introduction
+# Introduction
 
-## TLE Breakdown
+TODO
+
+# TLE Breakdown
 First, we will need to extract the orbital elements from the TLE. The format is as follows:
 
 ## Example TLE
@@ -67,3 +69,22 @@ ISS (ZARYA)
 | 69 | Checksum | Modulo-10 checksum for Line 2| 8 |
 
 </div>
+
+# Kepler's Equation
+
+Kepler's equation is as follows:
+
+$$M = E - e\sin(E)$$
+
+Where:
+-  $E$ is the *eccentric anomaly*. This is auxiliary angle on an enclosing orbit, used to map the where the satellite is along an ellipse.
+
+- $M$ is the *mean anomaly*. This is the angle proportional to the time since *periapsis*. Periapsis being the point of the orbit where the satellite is closest to Earth's center of mass. 
+
+- $e$ is the *eccentricity*, or shape parameter, of the (assumed) elliptical orbit. 
+
+This is a *transcendental* equation. TODO
+
+Under the assumption of a near circular orbit, that is with eccentricity significantly less than 1 (i.e., $e << 1$) Kepler's Equation simplifies using a Taylor series expansion. 
+
+The benefit of making this assumption is that in this for Kepler's lets us calculate a satellite's position as a function of time, rather than iteratively. 
