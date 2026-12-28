@@ -14,9 +14,18 @@ toc:
 ---
 
 # Introduction
+The format of this blog series is going to be a little different. This is a Python project I actually completed over a year ago. In short, it's a GUI that allows the user to select a satellite (of those available on Celestrak, a satellite tracking website), insert their address and a time window, then uses that data to generate a graphic showing when (time, UTC) and where (azimuth and elevation) the selected satellite is visible to the user's address during the selected time window.
 
-TODO
+I am going to break down each part of script in a different blog post, and really dig into the mathematics and methods used at each step. But, most (if not all) of the working Python scripts will be on the [Projects]() site (generated from the ```marimo``` branch of the [Satellite Spotter Github]()), with references to the appropriate posts in the comments. My intention is make it easier to follow, and to be able to use the blogs as documentation for the GUI, available on the [```main``` Github branch](). 
 
+Basically ... TOD0
+
+- Two-Line Element (TLE) retrieval (using Celestrak API)
+- Keplerian and SGP4 propagation using the TLE orbital elements
+- Azimuth and elevation calculations (including range and line-of-sight [LOS])
+- Proportional navigation to describe how to track the satellite across the sky
+
+ 
 # TLE Breakdown
 First, we will need to extract the orbital elements from the TLE. The format is as follows:
 
@@ -83,7 +92,7 @@ Where:
 
 - $e$ is the *eccentricity*, or shape parameter, of the (assumed) elliptical orbit. 
 
-This is a *transcendental* equation. This just means you cannot use standard arithmetic operations (that is, addition, multiplication, etc.) to solve it. These typically require limiting processes like infinite series or integration to solve.  
+Kepler's is a *transcendental* equation. This just means you cannot use standard arithmetic operations (that is, addition, multiplication, etc.) to solve for a satellite's position, $E$. These typically require limiting processes like infinite series or integration to solve.  
 
 Under the assumption of a near circular orbit, that is with eccentricity significantly less than 1 (i.e., $e << 1$) Kepler's Equation simplifies using a Taylor series expansion. 
 
