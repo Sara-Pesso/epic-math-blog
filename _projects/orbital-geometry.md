@@ -4,6 +4,7 @@ title: "Orbital Geometry: How to Spot Satellites!"
 description: An overview of the math behind calculating azimuth and elevation between the ground a satellite, and how to use that in a Python script. 
 img: /assets/img/orbital_geometry/iss.jpg
 category: work
+marimo: true
 ---
 
 All Python scripts referenced in this project can be found on this [Github Repo](TODO).
