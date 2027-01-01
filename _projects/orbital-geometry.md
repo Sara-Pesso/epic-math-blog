@@ -16,4 +16,5 @@ Below is a downloadable PDF version of this project, rendered in LaTeX. There is
   </iframe>
 </div>
 
-<iframe src="https://molab.marimo.io/github/Sara-Pesso/satellites/blob/marimo/kepler.py?embed=true" sandbox="allow-scripts allow-same-origin allow-downloads allow-popups allow-forms" allow="microphone" allowfullscreen width="100%" height="700" frameborder="0"></iframe>
+<!-- https://molab.marimo.io/github/github.com/Sara-Pesso/rsa/blob/main/marimo_scripts/rsa_decryption.py -->
+<iframe src="https://molab.marimo.io/github/Sara-Pesso/satellites/blob/marimo/kepler.py/wasm?embed=true" sandbox="allow-scripts allow-same-origin allow-downloads allow-popups allow-forms" allow="microphone" allowfullscreen width="100%" height="700" frameborder="0"></iframe>
